@@ -6,9 +6,21 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Jason Orlando's Portofolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Playfair+Display:ital,wght@1,500&family=Cormorant+Garamond:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,500&family=Cormorant+Garamond:wght@500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
+  <div id="intro" class="intro">
+    <div class="intro-stars" id="introStars"></div>
+    <div class="intro-content">
+      <h1>Jason Orlando</h1>
+      <button id="startBtn" class="intro-start">START</button>
+    </div>
+  </div>
 
   <nav class="navbar">
   <div class="logo">Welcome to Jason's Portofolio</div>
@@ -22,32 +34,29 @@
 
 <section id="home" class="hero">
   <div class="hero-content">
-    <span class="badge">Ready to Innovate</span>
-    <h1>Frontend & Backend<br><span class="highlight">Developer</span></h1>
-    <p class="subtitle">Computer Science Student</p>
+    <span class="badge">READY TO INNOVATE</span>
+    <h1><span class="highlight">Programmer</span></h1>
+    <p class="subtitle">Developer</p>
+    <p class="motto">"From idea to code, from code to creation."</p>
     <p class="description">
-      Mahasiswa aktif Computer Science di Universitas Bina Nusantara Semarang 
-      <br> yang berfokus pada Web Development, 
-      <br> Game Development, Machine Learning, dan
-      <br> Internet of Things (IoT).
-    </p>
-    <p class="description">
-      Memiliki keahlian dalam bidang coding sehingga dipercaya dalam dunia komputer,
-      <br>seperti pembuatan backend dan frontend sebuah software berbasis web, perakitan hardware,
-      <br>serta game design (character rigging, scripting, interface, dan flow).
+      Continuously learning and solving problems through code, from clean
+      interfaces to the logic behind the scenes, with an open mind for collaboration.
     </p>
 
-    <div class="skills">
-      <span>HTML</span>
-      <span>Python</span>
-      <span>C & CSS</span>
-      <span>JavaScript</span>
-      <span>SQL</span>
-    </div>
+    <div class="hero-actions">
+      <div class="skills">
+        <span>HTML</span>
+        <span>Python</span>
+        <span>C & C++</span>
+        <span>JavaScript</span>
+        <span>CSS</span>
+        <span>SQL</span>
+      </div>
 
-    <div class="cta-buttons">
-      <a href="#portfolio" class="btn btn-primary">Projects</a>
-      <a href="#contact" class="btn btn-secondary">Contact</a>
+      <div class="cta-buttons">
+        <a href="#portfolio" class="btn btn-primary">My Projects</a>
+        <a href="#contact" class="btn btn-secondary">Contact</a>
+      </div>
     </div>
   </div>
 
@@ -63,11 +72,33 @@
   
   <div class="about-content">
   <h2>About Me</h2>
-  <p>
-    Jason Orlando, seorang mahasiswa Bina Nusantara Semarang jurusan Computer Science berusia 19 tahun, 
-    <br>yang memiliki ketertarikan dengan dunia pemrograman dalam beberapa bahasa, seperti C, C++, Python, html, dan lainnya.
-    <br>Ketertarikan untuk belajar tersebut muncul karena perkembangan zaman yang mengharuskan teknologi untuk terus meluas, termasuk Game Development.
-  </p>
+    <p>
+      Jason Orlando is an active Computer Science student at Bina Nusantara University Semarang.
+      He has an interest in programming across several languages,
+      such as C, C++, Python, HTML, and more. This interest grew out of the pace
+      of modern development, which demands that technology keep expanding, including Artificial Intelligence (AI), games,
+      applications, and websites that support human activities.
+    </p>
+    <p>
+      Focused on Web Development, Game Development, Machine Learning,
+      Full Stack Development, and the Internet of Things (IoT), with strong coding skills
+      in building backends and frontends, websites, software, and applications,
+      assembling hardware, and designing games (character rigging, scripting,
+      interface, and mechanics).
+    </p>
+
+  <a href="https://drive.google.com/file/d/1r-_rpyG8BxOl84Pgf-giej3cjBpwUHI9/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="cv-box">
+    <span class="cv-icon">📄</span>
+    <span>My CV</span>
+
+    <span class="cv-cursor" aria-hidden="true">
+    <span class="cv-ripple"></span>
+    <svg viewBox="0 0 24 24">
+      <path d="M5 3l14 8-6 2-2 6z" fill="#ffffff" stroke="#042f2e" stroke-width="1.5" stroke-linejoin="round"/>
+    </svg>
+    </span>
+  </a>
+  
   </div>
 </section>
 
@@ -78,28 +109,27 @@
       <img src="images/Picture1.png">
       <h3>Marketplace Christian Wijaya</h3>
       <p>
-        Project pertama yang merupakan marketplace yang menyediakan fashion terkini, mulai dari pakaian, footwear, dan aksesoris.
+        My first frontend project: a marketplace for the latest fashion, from clothing and footwear to accessories.
       </p>
-      <a href="https://christian-wijaya-website.netlify.app/" target="_blank">Lihat Projek →</a>
+      <a href="https://christian-wijaya-website.netlify.app/" target="_blank">See My Project →</a>
     </div>
     <div class="portfolio-card">
       <img src="images/Picture 2.png">
       <h3>StockAI</h3>
       <p>
-        Stock Predict adalah sebuah dashboard aplikasi berbasis web cerdas yang mengintegrasikan data pasar saham secara real-time dengan
-        <br>prediksi berbasis Machine Learning disertai UI yang ramah pengguna, simpel, bersih, dan intuitif.
+        StockAI is a smart web dashboard that combines real-time stock market data with Machine Learning predictions,
+        wrapped in a clean, simple, and intuitive interface.
       </p>
-      <a href="https://ux-ui-stockai-new-4app6838vcbdcm6u4veehuy.streamlit.app/" target="_blank">Lihat Projek →</a>
+      <a href="https://ux-ui-stockai-new-4app6838vcbdcm6u4veehuy.streamlit.app/" target="_blank">See My Project →</a>
     </div>
-     <div class="portfolio-card">
-      <img src="Picture1.png">
-      <h3>Thrivea</h3>
+    <div class="portfolio-card">
+      <img src="images/Picture4.png">
+      <h3>PhisingGuardAI</h3>
       <p>
-        Platform marketplace berbasis web yang dirancang khusus untuk memberdayakan pelaku Usaha Mikro, Kecil, dan Menengah (UMKM) di Indonesia. 
-        <br> Tidak hanya menyediakan ruang berjualan online, tetapi juga menghadirkan fitur inovatif berupa Kalender Event yang 
-        <br> menghubungkan penjual UMKM dengan penyelenggara event secara langsung melalui sistem proposal digital.
+        A web-based system that uses a Random Forest model to classify links as phishing or legitimate,
+        with a clear explanation for each result generated by Qwen LLM.
       </p>
-      <a href="https://ux-ui-stockai-new-4app6838vcbdcm6u4veehuy.streamlit.app/" target="_blank">Lihat Projek →</a>
+      <a href="https://huggingface.co/spaces/KanagawaYamada/PhishGuard-AI" target="_blank">See My Project →</a>
     </div>
   </div>
 </section>
@@ -108,9 +138,18 @@
   <h2>Contact</h2>
   <p>Email: jason.orlando006@gmail.com</p>
   <div class="socials">
-    <a href="https://github.com/JasonOrlando-006" target="_blank">GitHub</a>
-    <a href="https://www.linkedin.com/in/jason-orlando-a58375218/" target="_blank">LinkedIn</a>
-    <a href="https://www.instagram.com/jas.or_/" target="_blank">Instagram</a>
+    <a href="https://github.com/JasonOrlando-006" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+      <i class="fa-brands fa-github"></i>
+      <span>GitHub</span>
+    </a>
+    <a href="https://www.linkedin.com/in/jason-orlando-a58375218/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+      <i class="fa-brands fa-linkedin-in"></i>
+      <span>LinkedIn</span>
+    </a>
+    <a href="https://www.instagram.com/jas.or_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+      <i class="fa-brands fa-instagram"></i>
+      <span>Instagram</span>
+    </a>
   </div>
 </section>
 
